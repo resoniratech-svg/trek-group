@@ -20,6 +20,12 @@ export default function ImageCarousel() {
     "/img13.webp",
     "/img14.webp",
     "/img15.webp",
+    "/img17.webp",
+    "/img18.webp",
+    "/img19.webp",
+    "/img20.webp",
+    "/img21.webp",
+    "/img22.webp",
   ];
   console.log("Images loaded: " + images.length);
 
@@ -38,7 +44,7 @@ export default function ImageCarousel() {
           100% { transform: translateX(calc(-100% - 1rem)); }
         }
         .animate-marquee {
-          animation: marquee 40s linear infinite;
+          animation: marquee 55s linear infinite;
         }
       `}</style>
 
